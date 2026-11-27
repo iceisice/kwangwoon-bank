@@ -1,0 +1,7 @@
+*.class
+*.jar
+*.war
+.vscode/
+.idea/
+*.iml
+.DS_Store
